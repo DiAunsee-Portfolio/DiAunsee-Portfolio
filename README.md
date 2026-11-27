@@ -27,7 +27,7 @@ This project demonstrates my ability to use SQL to explore, manipulate, and anal
 - Joins
 - Business question analysis
 
-[View SQL Project](./SQL-Project)
+[View SQL Project](https://github.com/DiAunsee-Portfolio/bellabeat-capstone-analysis#bellabeat-smart-device-usage--growth-strategy-capstone)
 
 ### Excel Project
 
