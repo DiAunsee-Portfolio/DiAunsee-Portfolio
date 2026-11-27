@@ -55,7 +55,7 @@ My capstone project brings together the analytical and technical skills I develo
 - Insight generation
 - Communicating recommendations
 
-[View Capstone Project](./Capstone-Project)
+[View Capstone Project](https://github.com/DiAunsee-Portfolio/bellabeat-capstone-analysis)
 
 ## About Me
 
